@@ -10,5 +10,5 @@ def tokens_custo(texto:str, custo_por_token: float = 0.0015) -> dict:
 
     }
 
-    especificacao = "loren loren loren"
-    print("Resultado" , tokens_custo(especificacao))
+especificacao = "loren loren loren"
+print("Resultado" , tokens_custo(especificacao))
